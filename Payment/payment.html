@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Complete Payment</title>
+    <link rel="stylesheet" href="payment.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="payment-box">
+      <h2>Complete Your Payment</h2>
+
+      <p class="plan-info">Plan: <span id="paymentPlan"></span></p>
+      <p class="amount">Amount: ₹<span id="paymentAmount"></span></p>
+
+      <div class="qr-box">
+        <img src="../images/QR.jpeg" width="300" alt="QR Code" />
+        <p>Scan QR using GPay / PhonePe</p>
+      </div>
+
+      <p class="instruction">After payment, enter your Transaction ID below</p>
+
+      <input type="text" id="txnId" placeholder="Enter Transaction ID" />
+      <div>
+        <input type="checkbox" id="paidCheck" />
+        <label for="paidCheck">I have completed payment</label>
+      </div>
+
+      <button onclick="confirmPayment()">I Have Paid</button>
+      <p id="paymentStatus"></p>
+    </div>
+
+    <script src="payment.js"></script>
+  </body>
+</html>

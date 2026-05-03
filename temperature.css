@@ -1,0 +1,75 @@
+body{
+font-family: Arial, sans-serif;
+background-color:#eaf7ea;
+margin:0;
+padding:0;
+}
+
+.container{
+width:70%;
+margin:auto;
+padding:30px;
+}
+
+h1{
+text-align:center;
+font-size:40px;
+color:#2f6b2f;
+margin-bottom:30px;
+}
+
+.section{
+background:white;
+padding:20px;
+margin-bottom:20px;
+border-radius:10px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+font-size:18px;
+}
+
+.section h2{
+color:#2f6b2f;
+margin-bottom:10px;
+}
+
+.section ul{
+padding-left:20px;
+}
+
+.heat{
+border-left:6px solid #ff6b6b;
+}
+
+.cold{
+border-left:6px solid #5dade2;
+}
+
+.checklist label{
+display:block;
+margin:10px 0;
+font-size:18px;
+}
+
+.checklist input{
+transform:scale(1.3);
+margin-right:10px;
+}
+
+.btn-back {
+  display: block;
+  margin: 30px auto;   /* centers the button */
+  padding: 12px 22px;
+  background-color: darkgreen;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.btn-back:hover{
+  background-color:rgb(6, 42, 6);
+}

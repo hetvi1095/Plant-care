@@ -1,0 +1,149 @@
+/* Body */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #EDE0D4; /* cream background */
+  margin: 0;
+  padding: 0;
+  color: #333;
+  text-align: center;
+}
+
+/* Container */
+.container {
+  max-width: 1000px;
+  margin: 40px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+/* Titles */
+h1 {
+  color: #7F5539; /* earthy brown */
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #656D4A; /* muted olive */
+  margin-top: 30px;
+  margin-bottom: 20px;
+}
+
+/* Paragraphs */
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Lists */
+ul {
+  text-align: left;
+  margin-left: 40px;
+  line-height: 1.8;
+  font-size: 18px;
+}
+
+/* Back button */
+.btn-back {
+  display: inline-block;
+  margin-bottom: 25px;
+  padding: 12px 22px;
+  background-color: #7F5539; /* earthy brown */
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+  background-color: #5E3E2A; /* darker brown */
+  transform: scale(1.05);
+}
+
+.btn-back i {
+  margin-right: 10px;
+}
+
+/* Soil grid layout */
+.soil-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Soil cards */
+.soil-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+/* Card icons */
+.soil-card i {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+/* Card titles */
+.soil-card h3 {
+  margin: 0 0 10px 0;
+}
+
+/* Card paragraphs */
+.soil-card p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Hover effect */
+.soil-card:hover {
+  transform: translateY(-5px) scale(1.02);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* Responsive for mobile */
+@media screen and (max-width: 768px) {
+  .soil-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Color combinations for each card */
+.soil-card:nth-child(1) {
+  background: #414833; /* dark olive */
+  color: #fff;      
+}
+
+.soil-card:nth-child(2) {
+  background: #656D4A; /* muted olive */
+  color: #fff;
+}
+
+.soil-card:nth-child(3) {
+  background: #656D4A; /* muted olive */
+  color: #fff;
+}
+
+.soil-card:nth-child(4) {
+  background: #414833; /* dark olive */
+  color: #fff;
+}
+
+.soil-card:nth-child(5) {
+  background: #414833; /* dark olive */
+  color: #fff;
+}
+
+.soil-card:nth-child(6) {
+  background: #656D4A; /* muted olive */
+  color: #fff;
+}

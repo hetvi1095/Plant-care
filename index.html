@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant Care Automation</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="main">
+      <nav>
+        <span> <img src="images/logo.png" /> </span>
+        <div class="three">
+          <div class="nav-notification"><i class="fa-solid fa-bell"></i></div>
+          <div class="nav-btn">
+            <button onclick="openSignup()">Sign up</button>
+          </div>
+          <div class="nav-menu" onclick="toggleMenu(event)">
+            <i class="fa-solid fa-bars"></i>
+          </div>
+        </div>
+      </nav>
+      <div class="side-menu" id="sideMenu">
+        <span class="close-btn" onclick="toggleMenu()">×</span>
+        <a href="#">Home</a> <a href="#">About</a> <a href="#">Plants</a>
+        <a href="#">Contact Us</a> <a href="#">Languages</a>
+        <a href="#">Settings</a>
+      </div>
+      <div class="search-container">
+        <div class="search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="searchInput" placeholder="Search Plant" />
+          <div class="dropdown-icon" onclick="toggleDropdown(event)">
+            <i class="fa-solid fa-caret-down"></i>
+          </div>
+          <div class="scan">
+            <i class="fa-regular fa-camera" id="cameraIcon"></i>
+          </div>
+          <div class="plant-list" id="plantList"></div>
+          <button onclick="searchPlant()">Search</button>
+        </div>
+      </div>
+      <div class="box-container">
+        <a href="water.html"><div class="boxes">Water</div></a>
+        <a href="fertilizer.html"><div class="boxes">Fertilizer</div></a>
+        <a href="soil.html"><div class="boxes">Soil</div></a>
+        <a href="Temperature.html"><div class="boxes">Temperature</div></a>
+      </div>
+      <div class="overlay"></div>
+    </div>
+    <div class="signup-popup" id="signupPopup">
+      <div class="signup-box">
+        <span class="close-btn" onclick="closeSignup()">×</span>
+        <h2>Sign Up</h2>
+        <input type="text" placeholder="Enter Name" />
+        <input type="email" placeholder="Enter Email" />
+        <input type="password" placeholder="Enter Password" />
+        <button>Create Account</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

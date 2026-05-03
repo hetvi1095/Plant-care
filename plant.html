@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <!-- Title of the webpage -->
+    <title>Plant Details</title>
+
+    <!-- Linking external CSS file -->
+    <link rel="stylesheet" href="plant.css" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- Main container holding the entire page -->
+    <div class="container">
+      <!-- Plant name will be inserted dynamically using JavaScript -->
+      <h1 id="plantTitle"></h1>
+
+      <!-- Plant information cards -->
+      <div class="plant-card">
+        <!-- Water requirement -->
+        <div class="info">
+          <h3>💧 Water Requirement</h3>
+          <p id="water"></p>
+        </div>
+
+        <!-- Soil type -->
+        <div class="info">
+          <h3>🌱 Soil Type</h3>
+          <p id="soil"></p>
+        </div>
+
+        <!-- Temperature -->
+        <div class="info">
+          <h3>🌡 Temperature</h3>
+          <p id="temp"></p>
+        </div>
+
+        <!-- Fertilizer -->
+        <div class="info">
+          <h3>🧪 Fertilizer</h3>
+          <p id="fert"></p>
+        </div>
+      </div>
+
+      <!-- Premium subscription section -->
+      <div class="premium">
+        <h2>Premium Plant Care</h2>
+
+        <p>Get full plant care guide, disease control and daily reminders.</p>
+
+        <!-- Button redirects user to subscription page -->
+        <a href="subscription.html">
+          <button class="subscribe">Subscribe to Unlock</button>
+        </a>
+      </div>
+
+      <!--back to home page-->
+      <a href="index.html">
+        <button class="btn">
+          <i class="fa-solid fa-circle-chevron-left"></i>
+        </button>
+      </a>
+    </div>
+
+    <!-- Linking JavaScript file -->
+    <script src="plant.js"></script>
+  </body>
+</html>

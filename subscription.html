@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Plant Care Subscription</title>
+    <link rel="stylesheet" href="subscription.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Choose Your Plan</h1>
+
+      <!-- Subscription Plans -->
+      <div class="plans">
+        <div class="plan">
+          <h2>Basic</h2>
+          <h3>₹49 / month</h3>
+          <p>✔ Basic plant care tips</p>
+          <p>✔ Water reminders</p>
+          <button onclick="showForm('Basic')">Select Plan</button>
+        </div>
+
+        <div class="plan">
+          <h2>Premium</h2>
+          <h3>₹99 / month</h3>
+          <p>✔ Full plant care guide</p>
+          <p>✔ Fertilizer schedule</p>
+          <p>✔ Disease prevention</p>
+          <button onclick="showForm('Premium')">Select Plan</button>
+        </div>
+
+        <div class="plan">
+          <h2>Pro</h2>
+          <h3>₹199 / month</h3>
+          <p>✔ Everything in Premium</p>
+          <p>✔ Expert plant tips</p>
+          <p>✔ Priority support</p>
+          <button onclick="showForm('Pro')">Select Plan</button>
+        </div>
+      </div>
+
+      <!-- Form + Payment side by side -->
+      <div id="formPaymentContainer">
+        <!-- Subscription Form -->
+        <div id="subscriptionForm" style="display: none">
+          <h3>Enter Your Details for <span id="planName"></span> Plan</h3>
+          <form id="formDetails">
+            <input
+              type="text"
+              name="user_name"
+              placeholder="Your Name"
+              required
+            /><br />
+            <input
+              type="email"
+              name="user_email"
+              placeholder="Your Email"
+              required
+            /><br />
+            <input
+              type="text"
+              name="selected_plant_category"
+              placeholder="Plant Category"
+              required
+            /><br />
+            <input
+              type="text"
+              name="selected_plant_name"
+              placeholder="Plant Name"
+              required
+            /><br />
+            <input type="hidden" name="plan" id="planInput" />
+            <button type="submit">Confirm & Continue to Payment</button>
+          </form>
+        </div>
+
+        <!-- Payment Section -->
+
+        <div id="formWarning"></div>
+
+        <div id="paymentSection">
+          <h2>Payment for <span id="paymentPlan"></span> Plan</h2>
+
+          <div class="paymentBox">
+            <h3>Scan QR to Pay</h3>
+            <img src="images/QR.jpeg" width="300" alt="QR Payment" />
+
+            <p class="payMsg">
+              Scan the QR code using any UPI app to complete your payment.
+            </p>
+
+            <div class="paymentForm">
+              <input
+                type="text"
+                id="txnId"
+                placeholder="Enter Transaction ID"
+              />
+
+              <div class="checkboxBox">
+                <input type="checkbox" id="paidCheck" />
+                <label for="paidCheck">I have completed payment</label>
+              </div>
+
+              <button class="payBtn" onclick="submit()">Submit</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="subscription.js"></script>
+  </body>
+</html>

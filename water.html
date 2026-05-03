@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Smart Plant Watering Dashboard</title>
+    <link rel="stylesheet" href="water.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <header>
+        <h1>💧 Smart Plant Watering</h1>
+        <p>Monitor soil moisture and keep your plants thriving!</p>
+      </header>
+
+      <div class="dashboard-grid">
+        <!-- Circular Moisture Gauge -->
+        <div class="card gauge-card">
+          <h2>Soil Moisture</h2>
+          <div class="gauge">
+            <div class="gauge-fill" id="gaugeFill"></div>
+            <div class="gauge-center" id="gaugeCenter">
+              <span id="gaugeValue">50%</span>
+            </div>
+          </div>
+          <p id="gaugeStatus">Ideal 🌿</p>
+          <input type="range" min="0" max="100" value="50" id="gaugeSlider" />
+        </div>
+
+        <!-- Watering Tips -->
+        <div class="card tips-card">
+          <h2>🌱 Watering Tips</h2>
+          <ul>
+            <li>Check soil before watering.</li>
+            <li>Water in the morning.</li>
+            <li>Use pots with drainage.</li>
+            <li>Adjust watering frequency seasonally.</li>
+          </ul>
+        </div>
+
+        <!-- Interactive Checklist -->
+        <div class="card checklist-card">
+          <h2>✔ Watering Tasks</h2>
+          <div class="progress-bar" id="progressBar"></div>
+          <label
+            ><input type="checkbox" class="task" /> Check soil moisture</label
+          >
+          <label><input type="checkbox" class="task" /> Water dry plants</label>
+          <label><input type="checkbox" class="task" /> Ensure drainage</label>
+          <label
+            ><input type="checkbox" class="task" /> Adjust watering
+            schedule</label
+          >
+        </div>
+      </div>
+    </div>
+    <a href="index.html">
+      <button class="btn-back">Go to home page</button>
+    </a>
+  </body>
+</html>
